@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Қазақша веб‑даму курсы — Интерктив курс</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+KR&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">ҚW</div>
+        <div class="brand-text">
+          <div class="product">Қазақша веб‑даму курсы</div>
+          <div class="muted">Толық нұсқаулық, шаблондар, UX чек‑лист</div>
+        </div>
+      </div>
+      <nav class="top-actions">
+        <a href="#" class="pill">Жүктеу</a>
+        <a href="#" class="pill outline">Байланыс</a>
+      </nav>
+    </header>
+
+    <aside class="sidebar panel" role="navigation" aria-label="Курстар">
+      <h3>Мәзір</h3>
+      <ul class="menu" id="menu">
+        <li><a href="html.html">HTML — Құрылым</a></li>
+        <li><a href="css.html">CSS — Дизайн</a></li>
+        <li><a href="js.html">JS — Интерактив</a></li>
+        <li><a href="#templates">Шаблондар</a></li>
+        <li><a href="#localization">Локализация ережелері</a></li>
+        <li><a href="#ux">UX чек‑лист</a></li>
+        <li><a href="#testing">Тестілеу сценарийлері</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <section class="hero card">
+        <h1>Қазақша веб‑сайт жасау — практикалық курс</h1>
+        <p class="lead">Толыққанды қазақша нұсқаулық — шаблондар, терминология базасы, локализация ережелері, UX чек‑лист және тестілеу сценарийлері.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="html.html">Бастау</a>
+          <a class="btn ghost" href="#templates">Шаблондарды көру</a>
+        </div>
+      </section>
+
+      <section id="overview" class="grid-3">
+        <article class="card">
+          <h4>Негізгі өнім</h4>
+          <p>Толыққанды қазақша нұсқаулық, ішіне шаблондар, локализация ережелері, UX чек‑лист және тестілеу сценарийлері енгізілген.</p>
+        </article>
+        <article class="card">
+          <h4>Ұсыныстар</h4>
+          <ul>
+            <li>Ұлттық қаріптерді стандарттау (мысалы, Noto Sans / Inter)</li>
+            <li>Терминология базасын жасау және тіркеу</li>
+            <li>Мобильді оптимизацияға басымдық беру</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h4>Нәтиже</h4>
+          <p>Соңында сіз адаптивті, локализацияланған қазақ тіліндегі сайт шаблонын және тестілеу жоспарын аласыз.</p>
+        </article>
+      </section>
+
+      <section id="templates" class="card templates-card">
+        <h3>Шаблондар (үнемі толықтырылатын)</h3>
+        <p>Қарапайым бастаушы шаблондары: landing, блог, портфолио, және админ-панель. Төменде әр шаблонға қысқаша сипаттама, алдын ала қарау, және жүктеу батырмалары бар.</p>
+
+        <div class="templates-grid">
+          <article class="template" data-name="landing">
+            <h4>Landing</h4>
+            <p class="muted">Таза, фокус-CTA, жылдам жүктелетін. Бір беттік орналасу.</p>
+            <div class="template-actions">
+              <button class="btn preview-btn" data-template="landing">Алдын ала қарау</button>
+              <button class="btn" data-download="landing">Жүктеу</button>
+            </div>
+          </article>
+          <article class="template" data-name="blog">
+            <h4>Блог</h4>
+            <p class="muted">Мақалалар үшін semantic құрылым және SEO ережелері.</p>
+            <div class="template-actions">
+              <button class="btn preview-btn" data-template="blog">Алдын ала қарау</button>
+              <button class="btn" data-download="blog">Жүктеу</button>
+            </div>
+          </article>
+          <article class="template" data-name="portfolio">
+            <h4>Портфолио</h4>
+            <p class="muted">Медиаконтент пен галерея, тез көрсету.</p>
+            <div class="template-actions">
+              <button class="btn preview-btn" data-template="portfolio">Алдын ала қарау</button>
+              <button class="btn" data-download="portfolio">Жүктеу</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="localization" class="card localization-card">
+        <h3>Локализация ережелері & құралдары</h3>
+        <p>Барлық UI мәтіндері — JSON файлдарда сақталсын (kk.json, ru.json). Мында сіз JSON мысалдарын көруге, көшіріп алуға және локальдерді тестілеуге болады.</p>
+
+        <div style="display:grid;grid-template-columns:1fr 320px;gap:12px;align-items:start">
+          <div>
+            <label><strong>kk.json (мысал)</strong></label>
+            <pre id="kkJson" class="json-box">{ "title": "Қош келдіңіз", "cta": "Іске кірісу", "nav": { "home": "Басты", "blog": "Блог" } }</pre>
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <button class="btn" id="copyKk">Көшіріп алу</button>
+              <button class="btn" id="downloadKk">Жүктеу JSON</button>
+            </div>
+          </div>
+
+          <div>
+            <label><strong>Тұрақты ережелер</strong></label>
+            <ul class="muted small">
+              <li>Күні: DD.MM.YYYY</li>
+              <li>Сандар: мың бөлгіші — үтір немесе бос орын</li>
+              <li>Қаріптер: Noto Sans / Inter</li>
+              <li>Терминдер базасын пайдаланыңыз: <a href="#" id="openTerms">Ашу</a></li>
+            </ul>
+            <hr/>
+            <label><strong>Локализация тесті</strong></label>
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <button class="btn" id="applyKk">Қолдану (preview)</button>
+              <button class="btn" id="applyRu">Қолдану (ru)</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="ux" class="card ux-card">
+        <h3>UX чек-лист (интерактив)</h3>
+        <div class="ux-grid">
+          <div>
+            <ul>
+              <li>Мобильді бірінші: интерактив элементтер ≥44×44px</li>
+              <li>Контраст: мәтін мен фон ≥4.5:1 — тексерушіні қолдану</li>
+              <li>Навигация: 3 кликтен артық тереңдік болмауы керек</li>
+              <li>Форма валидациясы — клиент және сервер</li>
+            </ul>
+          </div>
+          <div>
+            <label><strong>Контраст тексеруші</strong></label>
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <input type="color" id="colorA" value="#0f172a"><input type="color" id="colorB" value="#ffffff">
+            </div>
+            <div style="margin-top:8px"><button class="btn" id="checkContrast">Тексеру</button></div>
+            <div id="contrastResult" class="muted small" style="margin-top:8px"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testing" class="card testing-card">
+        <h3>Тестілеу сценарийлері & құралдар</h3>
+        <ol>
+          <li>Кросс-браузер: Chrome, Safari, Firefox (мобильді/десктоп).</li>
+          <li>Желі тестілеу: 3G, 4G, офлайн күйінде сайттың деградациясын тексеру.</li>
+          <li>Локализация тесті: барлық мәтіндер kk.json арқылы ауыстырылып, сапасыз аударма жоқтығын тексеру.</li>
+        </ol>
+        <div style="display:flex;gap:8px;margin-top:12px">
+          <button class="btn" id="openNetworkSim">Сымталған желі — 3G</button>
+          <button class="btn" id="openOfflineSim">Офлайн режим</button>
+        </div>
+      </section>
+
+      <!-- Preview modal -->
+      <div id="previewModal" class="preview-modal" aria-hidden="true">
+        <div class="preview-modal-inner">
+          <button id="closePreview" class="btn">Жабу</button>
+          <div class="preview-toolbar" style="display:flex;gap:8px;margin:8px 0">
+            <button class="btn" data-size="desktop">Desktop</button>
+            <button class="btn" data-size="tablet">Tablet</button>
+            <button class="btn" data-size="mobile">Mobile</button>
+            <button class="btn" id="downloadTemplate">Жүктеу шаблон</button>
+          </div>
+          <iframe id="templatePreview" style="width:100%;height:60vh;border:1px solid var(--border);border-radius:8px"></iframe>
+        </div>
+      </div>
+
+      <footer class="foot card">
+        <div>© 2026 Қазақша веб‑даму курсы — Барлық құқықтар қорғалған</div>
+        <div class="muted small">Ұсыныс: қаріптер мен терминология базасын Git репозиторийде сақтау.</div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app_polished.js"></script>
+</body>
+</html>

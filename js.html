@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JS — Интерактив</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-topic="js">
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">ҚW</div>
+        <div class="brand-text">
+          <div class="product">JS — Интерактив</div>
+          <div class="muted">Интерактив модуль</div>
+        </div>
+      </div>
+    </header>
+    <aside class="sidebar panel">
+      <h3>Мәзір</h3>
+      <ul class="menu">
+        <li><a href="index.html">Басты</a></li>
+        <li><a href="html.html">HTML</a></li>
+        <li><a href="css.html">CSS</a></li>
+        <li><a href="js.html">JS</a></li>
+      </ul>
+      <div style="margin-top:12px">
+        <div id="levelsWrap"></div>
+      </div>
+    </aside>
+    <main class="main">
+      <section class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div>
+            <h2 id="levelTitle">—</h2>
+            <div class="muted" id="goalText"></div>
+          </div>
+          <div class="small">Score: <span id="score">0</span></div>
+        </div>
+        <div style="margin-top:12px" id="explainText"></div>
+        <div class="muted small" id="hintText"></div>
+      </section>
+
+      <section class="card">
+        <div style="display:grid;grid-template-columns:1fr 420px;gap:12px;align-items:start">
+          <div>
+            <label><strong>HTML (ұсынылған шаблон)</strong></label>
+            <textarea id="htmlEditor" style="width:100%;height:220px;font-family:monospace"></textarea>
+            <label style="margin-top:8px"><strong>Other / CSS / JS</strong></label>
+            <textarea id="otherEditor" style="width:100%;height:120px;font-family:monospace"></textarea>
+            <div style="margin-top:8px;display:flex;gap:8px">
+              <button id="runBtn" class="btn primary">Тексеру</button>
+              <button id="resetBtn" class="btn">Қайта жүктеу</button>
+              <button id="skipBtn" class="btn">Келесі</button>
+              <button id="copyBtn" class="btn">Көшіру</button>
+              <button id="downloadBtn" class="btn">Жүктеу</button>
+            </div>
+            <div id="status" style="margin-top:8px"></div>
+          </div>
+          <div>
+            <label><strong>Превью</strong></label>
+            <iframe id="previewFrame" style="width:100%;height:360px;border:1px solid #e6eefb;border-radius:8px"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <footer class="foot card">
+        <div class="small muted">© Қазақша веб‑даму курсы</div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app_polished.js"></script>
+</body>
+</html>
